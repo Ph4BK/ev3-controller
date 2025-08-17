@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align: center;">
+    <h1>Car Game</h1>
+    <div style="display: inline-flex; align-items: flex-start; gap: 8px;">
+		<div style="display: flex; flex-direction: column; align-items: flex-start;">
+            <div style="display: flex; align-items: flex-start; gap: 0;">
+                <canvas id="speed" width="100" height="450" style="border: 1px solid black; margin-top: 20px;"></canvas>
+                <canvas id="speedScale" width="40" height="490"></canvas>
+            </div>
+            <div style="margin-top: 6px; width: 100px; text-align: center;">Speed (RPM)</div>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-start;">
+            <canvas id="direction" width="480" height="60" style="border: 1px solid black; margin-top: 20px; margin-left: 20px;"></canvas>
+			<canvas id="directionScale" width="520" height="30"></canvas>
+			<div style="margin-top: 6px; width: 520px; text-align: center;">Turn (deg/s)</div>
+        </div>
+    </div>
+    <div style="margin-top: 12px;">
+        <button id="exitBtn">Exit</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
